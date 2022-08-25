@@ -8,10 +8,10 @@ Puedes optar por escribir tu propio script e importar "backend.py" si prefieres 
 # Bitso API
 https://bitso.com/api_info?l=es
 
-## Course of Python making a Telegram bot
-### 030 Crear un BOT en TELEGRAM #1 paso a paso con pyTelegramBotAPI [curso Python]
+## Curso de Python haciendo un bot de Telegram
+### pyTelegramBotAPI
 https://www.youtube.com/watch?v=TLtnXAWFUQg
-### 031 Crear un BOT en TELEGRAM #2: botones de respuesta ReplyKeyboardMarkup [curso Python]
+### Botones de respuesta ReplyKeyboardMarkup
 https://www.youtube.com/watch?v=3OHnn5gVbRQ
-### 032 Crear un BOT en TELEGRAM #3: botones inline InlineKeyboardMarkup [curso Python]
+### Botones inline InlineKeyboardMarkup
 https://www.youtube.com/watch?v=9g7uzYv-5ys
