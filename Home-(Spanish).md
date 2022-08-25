@@ -1,11 +1,21 @@
 Bienvenido al wiki de botCrypTrader !
 
-Debes renombrar "example_config.py" a "config.py".
-Ejecuta "forTelegram.py" desde tu linea de comandos, el script funcionará como backEnd mientras que un bot de Telegram te servirá de interface gráfica frontEnd.
-Puedes optar por escribir tu propio script e importar "backend.py" si prefieres controlarlo por linea de comandos.
+# Cómo usar
+### Primeras configuraciones
+Debes renombrar "example_config.py" a "_**config.py**_". <br> `mv example_config.py config.py`
+
+Editaremos en nuestro archivo config.py la variable `TELEGRAM_TOKEN = "TelegramToken"`, aquí reemplazaremos por el token que recibimos del BotFather de Telegram
+
+### Empezar a usar
+Ejecuta `python3 forTelegram.py` desde tu linea de comandos, el script funcionará como backEnd en tu linea de comandos.
+ mientras que un bot de Telegram te servirá de interface gráfica frontEnd.
+
+Puedes optar por escribir tu propio script e importar "_**backend.py**_" si prefieres controlarlo por linea de comandos.
 
 
-# Bitso API
+# Bibliografia
+
+## Bitso API
 https://bitso.com/api_info?l=es
 
 ## Curso de Python haciendo un bot de Telegram
